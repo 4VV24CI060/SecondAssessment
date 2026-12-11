@@ -5,9 +5,9 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class CalculatorTest {
+public class CalciTest {
 
-    private final Calculator calc = new Calculator();
+    private final Calci calc = new Calci();
 
     @Test
     public void testAdd() {

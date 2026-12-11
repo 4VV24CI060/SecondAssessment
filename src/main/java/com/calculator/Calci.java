@@ -1,7 +1,7 @@
 
 package com.calculator;
 
-public class Calculator {
+public class Calci {
 
     public int add(int a, int b) {
         return a + b;
@@ -13,7 +13,7 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        Calculator calc = new Calculator();
+        Calci calc = new Calci();
 
         System.out.println("--- Simple Calculator Execution ---");
 
